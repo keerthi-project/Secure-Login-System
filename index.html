@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Welcome · Secure Login{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Account security demo</h1>
+  <p>Create an account or sign in to view a protected dashboard.</p>
+  <div class="actions">
+    <a class="button" href="{{ url_for('register') }}">Create account</a>
+    <a class="button secondary" href="{{ url_for('login') }}">Log in</a>
+  </div>
+</section>
+{% endblock %}
